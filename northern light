@@ -1,0 +1,15 @@
+graph TD
+    %% Nodes
+    A[Industrial Emitter\n(Customer: e.g., Yara, Ørsted)]
+    B[Govt / EU Regulators]
+    C[Northern Lights JV\n(Shell, Equinor, TTE)]
+    D[Voluntary Carbon Market\n(e.g., Microsoft)]
+
+    %% Flows
+    B -- "Charges Carbon Tax (ETS)" --> A
+    A -- "Pays T&S Tariff\n(Fee < Tax)" --> C
+    A -- "Avoids Tax Payment" --> A
+    
+    %% Optional flow
+    A -- "Sells Carbon Removal Credits\n(if biogenic CO2)" --> D
+    D -- "Pays for Credits" --> A
